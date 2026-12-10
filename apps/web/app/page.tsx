@@ -21,7 +21,7 @@ import {
   Code2,
 } from 'lucide-react';
 
-const GITHUB_REPO_URL = 'https://github.com/YOUR_GITHUB_USERNAME/cloudsec-ai';
+const GITHUB_REPO_URL = 'https://github.com/Itznikhil028/cloudsec-ai';
 
 const TYPEWRITER_PHRASES = [
   'Remediate with AI.',
